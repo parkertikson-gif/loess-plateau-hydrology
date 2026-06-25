@@ -1,0 +1,9 @@
+quantity,value
+T_trend_degC_per_yr,0.019828259251105047
+mk_p_domain_mean,0.4680001686472355
+C_C_sensitivity_frac_per_degC,0.07
+ET_mean_mm_per_yr,370.6411731633124
+C_C_expected_dET_mm_per_yr_per_yr,0.5144418489431114
+observed_MOD16A3GF_dET_mm_per_yr_per_yr,4.64
+fraction_from_temperature,0.11087108813429125
+fraction_requiring_vegetation,0.8891289118657087

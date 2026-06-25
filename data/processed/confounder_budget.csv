@@ -1,0 +1,6 @@
+Confounder,Low (cm/yr),High (cm/yr),Direction,Spatial,Source / derivation,Mid (cm/yr)
+Coal mining (Shanxi),-0.15,-0.05,amplifies depletion,concentrated in eastern (Shanxi) cells; up to -0.75 to -2.25 cm/yr in Shanxi cells,"Shanxi annual production ~750 Mt/yr; 10-30% GRACE detectability; ~100,000 km² footprint",-0.1
+Xiaolangdi reservoir,0.01,0.02,dampens depletion,"one cell at 34.5°N, 111.5°E (dam location)","Reservoir operational since 2002, no secular filling trend; Yellow R. reservoir storage trend ~0.9 km³/yr (Chen et al. 2024)",0.015
+Agricultural groundwater extraction,-0.1,0.0,pre-existing baseline (not a trend driver),distributed; partially offset by GGP cropland conversion,"Yellow R. Basin extraction ~30-40 km³/yr, ~30% in Loess Plateau (Liu et al. 2023)",-0.05
+Sediment retention bias,0.085,0.085,masks true depletion,GRACE footprint average,Wang et al. 2018 (doi:10.1029/2018GL077425); 90% sediment load reduction since GGP,0.085
+Natural erosion,-0.02,-0.01,negligible post-GGP,distributed; pre-GGP rate cut by ~90%,"Pre-GGP erosion 10,000-25,000 t/km²/yr reduced ~90% by GGP (Wang et al. 2016)",-0.015

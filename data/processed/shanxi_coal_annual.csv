@@ -1,0 +1,27 @@
+year,annual_Mt,n_months_effective,complete,method
+2000,,10,False,INCOMPLETE (10/12 months)
+2001,217.49400000000003,12,True,sum 12 monthly
+2002,242.90400000000002,12,True,sum 12 monthly
+2003,291.961,12,True,sum 12 monthly
+2004,372.01800000000003,12,True,sum 12 monthly
+2005,437.45099999999996,12,True,sum 12 monthly
+2006,495.798,12,True,sum 12 monthly
+2007,566.4680000000001,12,True,sum 12 monthly
+2008,595.8799999999999,12,True,sum 12 monthly
+2009,588.153,12,True,sum 12 monthly
+2010,,5,False,INCOMPLETE (5/12 months)
+2011,,3,False,INCOMPLETE (3/12 months)
+2012,,0,False,INCOMPLETE (0/12 months)
+2013,,0,False,INCOMPLETE (0/12 months)
+2014,,0,False,INCOMPLETE (0/12 months)
+2015,934.456,12,True,Feb_acc + Mar..Dec
+2016,810.275,12,True,Feb_acc + Mar..Dec
+2017,850.5740000000001,12,True,Feb_acc + Mar..Dec
+2018,875.679,12,True,Feb_acc + Mar..Dec
+2019,961.9509999999998,12,True,Feb_acc + Mar..Dec
+2020,1051.332,12,True,Feb_acc + Mar..Dec
+2021,1175.142,12,True,Feb_acc + Mar..Dec
+2022,1298.555,12,True,Feb_acc + Mar..Dec
+2023,1372.28,12,True,Feb_acc + Mar..Dec
+2024,1272.72,12,True,Feb_acc + Mar..Dec
+2025,1327.55,12,True,Feb_acc + Mar..Dec

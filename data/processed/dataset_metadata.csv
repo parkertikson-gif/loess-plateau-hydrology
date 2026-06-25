@@ -1,0 +1,7 @@
+Dataset,Version,Variable,Spatial res.,Temporal res.,Coverage,Source,Role
+GRACE/GRACE-FO CSR RL06M,RL06 mascon v02,TWS anomaly (cm EWH),~0.5° (~50 km),Monthly,2002-04 – 2024-12,NASA PO.DAAC / earthaccess,Primary outcome variable
+CHIRPS v2.0,v2.0 final,Precipitation (mm/month),0.05° (~5 km),Monthly,1981-01 – present,UCSB CHC / CHIRPS FTP,Precipitation covariate / water balance
+TerraClimate AET,v2024,Actual ET (mm/month),1/24° (~4 km),Monthly,1958-01 – present,U. Idaho OPeNDAP (Abatzoglou et al. 2018),ET in water balance residual
+MODIS MOD13C2,v6.1,NDVI (dimensionless),0.05° CMG,Monthly,2000-03 – present,NASA LPDAAC / earthaccess,Greening proxy (replaces MOD44B per prof. feedback)
+TerraClimate PET,CDS v1,Reference ET (mm/month),0.1° (~9 km),Monthly mean,1950-01 – present,ECMWF Copernicus CDS,PET for aridity index (AI = PET/P)
+G-REALM,v7,Lake/reservoir height (m),Point (Xiaolangdi Dam),10-day,1992-01 – present,USDA G-REALM,Reservoir storage correction for GRACE

@@ -1,0 +1,29 @@
+# === Secrets — NEVER commit ===
+.env
+.env.*
+.cdsapirc
+.netrc
+*.key
+*.pem
+service-account*.json
+
+# === Raw datasets (4.3 GB; redownloadable from public sources per README) ===
+data/raw/
+
+# === Local environment / tooling ===
+.venv/
+.ipynb_checkpoints/
+.claude/
+
+# === OS / editor cruft ===
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# === Python cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
