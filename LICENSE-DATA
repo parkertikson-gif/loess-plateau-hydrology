@@ -1,0 +1,37 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Parker Tikson
+
+The derived data products in data/processed/ and the figures in figures/ in
+this repository are licensed under the Creative Commons Attribution 4.0
+International License.
+
+You are free to:
+  • Share — copy and redistribute the material in any medium or format
+  • Adapt — remix, transform, and build upon the material for any purpose,
+            even commercially
+
+Under the following terms:
+  • Attribution — You must give appropriate credit (cite the accompanying
+                  manuscript, Earth's Future submission #2026EF008939, or
+                  its assigned DOI once published), provide a link to the
+                  license, and indicate if changes were made. You may do so
+                  in any reasonable manner, but not in any way that suggests
+                  the licensor endorses you or your use.
+  • No additional restrictions — You may not apply legal terms or
+                  technological measures that legally restrict others from
+                  doing anything the license permits.
+
+Full license text:    https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable code:  https://creativecommons.org/licenses/by/4.0/
+
+--------------------------------------------------------------------------------
+Scope: this license applies to the DERIVED DATA PRODUCTS and FIGURES in this
+repository — specifically the contents of data/processed/ (NetCDF and CSV
+outputs) and figures/ (PNG and PDF outputs).
+
+Source code is licensed separately under the MIT License; see LICENSE-CODE.
+
+Raw upstream datasets (GRACE/GRACE-FO, CHIRPS, MODIS, ERA5, TerraClimate,
+G-REALM, NBS China) are not redistributed in this repository; they retain the
+licenses of their original providers.
